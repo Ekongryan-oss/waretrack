@@ -1,0 +1,4 @@
+item_id,supplier_id,date_received,shelf_life_days,location,checked_out
+I1,S1,2026-12-01,10,C1,False
+I2,S1,2026-12-05,30,C1,False
+I3,S2,2026-12-10,400,A1,False
